@@ -1,0 +1,31 @@
+# Python and test outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Credentials and personal data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+euler-pair.json
+cloud.json
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+.DS_Store
+
+# Model checkpoints and data
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+checkpoints/
+datasets/
+training-data/
