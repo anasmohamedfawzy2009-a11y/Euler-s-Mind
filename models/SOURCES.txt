@@ -1,0 +1,2 @@
+PP-OCRv5_mobile_det_onnx (Apache-2.0): https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det_onnx/tree/e6f4fa85f00e168c862bc462aebca69eef9b3d3d
+en_PP-OCRv5_mobile_rec_onnx (Apache-2.0): https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec_onnx/tree/3fafbc3b5dcf93dd72add9f48368be8a3a2cd33b

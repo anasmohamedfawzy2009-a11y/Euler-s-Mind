@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS submissions (
+ device TEXT NOT NULL,
+ id TEXT NOT NULL,
+ payload TEXT NOT NULL,
+ received_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ PRIMARY KEY (device,id)
+);
